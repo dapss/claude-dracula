@@ -1,0 +1,5 @@
+{
+  "name": "claude-dracula",
+  "owner": { "name": "dapss" },
+  "plugins": [{ "name": "dracula", "source": "./" }]
+}
