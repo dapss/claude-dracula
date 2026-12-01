@@ -4,6 +4,7 @@ import { makeColors } from './make-colors.js'
 
 // Dracula palette: bg #282a36, current line #44475a, fg #f8f8f2, comment #6272a4,
 // purple #bd93f9, pink #ff79c6, green #50fa7b, orange #ffb86c, red #ff5555.
+// Panels and menus use the spec's Background Light / floating-element color #343746.
 const { theme, problems } = makeColors({
   label: 'Dracula',
   only: 'dark',
@@ -14,8 +15,8 @@ const { theme, problems } = makeColors({
       anchors: {
         'surface-0': '#21222c',
         'surface-1': '#282a36',
-        'surface-2': '#2c2e3b',
-        'surface-3': '#303241',
+        'surface-2': '#343746',
+        'surface-3': '#343746',
         'text-primary': '#f8f8f2',
         'text-secondary': '#d6d8e8',
         'text-muted': '#a3abd1',
