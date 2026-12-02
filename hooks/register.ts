@@ -37,11 +37,8 @@ export const register: Register = on => {
     if (unpainted !== undefined) {
       $.ui.toast(unpainted)
     }
-    const set = await $.theme.set(LOOK)
-
-    if (!set.isDrawn) {
-      $.ui.status(set.reason)
-    }
+    // The theme stands even when no window draws it yet; it shows once one attaches.
+    await $.theme.set(LOOK)
 
     return next(e)
   })
